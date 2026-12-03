@@ -1,0 +1,6 @@
+{
+  "name": "Podología Mialis",
+  "description": "Podología especializada en Santa Anita, Lima. Reserva tu cita en línea, consulta tratamientos, testimonios, ubicación en Google Maps y atención directa por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
